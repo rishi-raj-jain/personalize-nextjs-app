@@ -1,0 +1,56 @@
+@import url("https://fonts.bunny.net/css2?family=Rubik:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Rubik", ui-sans-serif, system-ui, sans-serif;
+  --color-bunny-navy: #223c6a;
+  --color-bunny-navy-dark: #051e38;
+  --color-bunny-navy-deep: #03192e;
+  --color-bunny-navy-text: #183d6d;
+  --color-bunny-orange: #fd8d32;
+  --color-bunny-orange-light: #ffaf48;
+  --color-bunny-pink: #ff2a64;
+  --color-bunny-sky: #e1f2ff;
+  --color-bunny-sky-light: #e5f4ff;
+  --color-bunny-blue-mid: #4a74a2;
+}
+
+@layer utilities {
+  .bg-bunny-hero {
+    background: linear-gradient(
+      135deg,
+      var(--color-bunny-navy-deep) 0%,
+      var(--color-bunny-navy-dark) 45%,
+      var(--color-bunny-navy) 100%
+    );
+  }
+
+  .bg-bunny-section {
+    background: linear-gradient(
+      0deg,
+      var(--color-bunny-sky) 0%,
+      var(--color-bunny-sky-light) 41%,
+      #ffffff 100%
+    );
+  }
+
+  .bg-bunny-cta {
+    background: linear-gradient(
+      85deg,
+      var(--color-bunny-pink) -133%,
+      var(--color-bunny-orange-light) 106%
+    );
+  }
+
+  .bg-bunny-cta-alt {
+    background: linear-gradient(
+      85deg,
+      var(--color-bunny-navy) 0%,
+      var(--color-bunny-blue-mid) 100%
+    );
+  }
+
+  .text-bunny-stat {
+    color: var(--color-bunny-orange);
+  }
+}
